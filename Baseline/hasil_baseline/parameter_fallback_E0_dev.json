@@ -1,0 +1,11 @@
+{
+  "threshold_bm25": 9.115267503478476,
+  "source": "E0 development set",
+  "method": "quantile_0.05_of_correct_top1_scores",
+  "percentile": 0.05,
+  "k1": 1.5,
+  "b": 0.75,
+  "jumlah_dev": 166,
+  "jumlah_prediksi_benar_dev": 163,
+  "warning": "Heuristik; belum dievaluasi dengan kueri out-of-scope"
+}

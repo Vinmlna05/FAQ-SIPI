@@ -1,0 +1,4 @@
+query_id,group_id,gaya_kueri,query_text,relevant_doc_id,prediksi_top1,rank_benar,hit1,fallback,skor_top1,n_kamus,n_osa,normalisasi_kamus,koreksi_osa,rank_E0,rank_E1,delta_rank_E3_vs_E0,delta_rank_E3_vs_E1,status_vs_E0,status_vs_E1
+Q0040,G_FAQ011,parafrase,"akun tim saya belum di verifikasi, saya tidak bisa menambahkannya sebagai anggota tim",FAQ011,FAQ019,3,0,1,7.044215515412446,0,2,,tim -> nim (d=1) | tim -> nim (d=1),2,2,-1,-1,Memburuk,Memburuk
+Q0216,G_FAQ009,singkatan,"misi, gmn cra membuat pengelompokan dan memilih Lokasi PI di SiPi",FAQ009,FAQ012,3,0,0,11.972798377826184,4,1,gmn -> bagaimana | cra -> cara | pi -> praktik industri | sipi -> sistem informasi praktik industri,misi -> isi (d=1),1,2,-2,-1,Memburuk,Memburuk
+Q0476,G_FAQ027,typo,bagaimana cara melakkuan pengajuan Selesai PI di SiPi,FAQ027,FAQ012,3,0,1,8.602652496743639,2,1,pi -> praktik industri | sipi -> sistem informasi praktik industri,melakkuan -> melakukan (d=1),1,2,-2,-1,Memburuk,Memburuk

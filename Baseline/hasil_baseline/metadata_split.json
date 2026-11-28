@@ -1,0 +1,17 @@
+{
+  "dev_sha256": "afafd79698738f21c8ffa24973ad7a760fd0ec468120586c79f4fc642c37f20a",
+  "test_sha256": "75da4a4aee9450ef2525b52610f42db4eb8dcb31732bee4e2f806409932183a3",
+  "jumlah_queries": 665,
+  "jumlah_corpus": 40,
+  "dev_n": 166,
+  "test_n": 499,
+  "group_id_definition": "G_ + relevant_doc_id (konservatif: satu grup per FAQ)",
+  "jumlah_grup": 40,
+  "grup_dev": 10,
+  "grup_test": 30,
+  "overlap_group_id": 0,
+  "random_state": 42,
+  "target_dev_fraction": 0.25,
+  "k1": 1.5,
+  "b": 0.75
+}
